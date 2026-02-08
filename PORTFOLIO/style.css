@@ -1,0 +1,43 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Montserrat', sans-serif;
+    background-image: url("img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+.cabecera{
+    display:flex;
+    align-items: center;
+    padding:60px;
+    
+}
+
+.foto{
+border:solid #e7e1e1 5px;
+border-radius: 50%;
+height: auto;
+width: 400px;
+display:flex;
+}
+
+.Texto-encabezado h1 {
+display:flex;
+font-size: 60px;
+margin-left: 40px;
+}
+
+.Texto-encabezado p {
+display:flex;
+font-size: 30px;
+margin-left: 40px;
+}
