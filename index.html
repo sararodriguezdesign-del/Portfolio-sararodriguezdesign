@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Rodriguez | Portafolio</title>
+    <meta name="description"
+        content="Portfolio de Sara Rodriguez - Perfil híbrido especializado en Marketing, Diseño y Desarrollo Web.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Google Fonts: Outfit for dynamic headings and Inter for clean body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons for premium outline aesthetics -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Scripts (Interacciones Dinámicas) -->
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <!-- Decorative background elements -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <!-- Navbar SPA -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Páginas a la izquierda -->
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-item active" data-target="inicio">Inicio</a></li>
+                <li><a href="#portfolio" class="nav-item" data-target="portfolio">Portfolio</a></li>
+                <li><a href="#servicios" class="nav-item" data-target="servicios">Servicios</a></li>
+                <li><a href="#contacto" class="nav-item" data-target="contacto">Contacto</a></li>
+            </ul>
+
+            <!-- Redes sociales a la derecha -->
+            <div class="nav-socials">
+                <a href="#" class="nav-social-icon"><i class="ph-bold ph-behance-logo"></i></a>
+                <a href="#" class="nav-social-icon"><i class="ph-bold ph-linkedin-logo"></i></a>
+                <a href="#" class="nav-social-icon"><i class="ph-bold ph-instagram-logo"></i></a>
+                <a href="#" class="nav-social-icon"><i class="ph-bold ph-facebook-logo"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- === SECCIÓN 1: INICIO (HERO) === -->
+        <section id="inicio" class="page-section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="badge">
+                        <i class="ph ph-sparkle"></i> Perfil Multidisciplinar
+                    </div>
+                    <h1 class="hero-title">Hola, soy <br><span class="highlight">Sara Rodriguez</span></h1>
+                    <p class="hero-subtitle">Perfil híbrido especializado en Marketing, Diseño y Desarrollo Web.</p>
+
+                    <div class="skills-container">
+                        <!-- Marketing Card -->
+                        <div class="skill-card marketing">
+                            <div class="skill-icon">
+                                <i class="ph-bold ph-trend-up"></i>
+                            </div>
+                            <div class="skill-text">
+                                <h3>Marketing y Publicidad</h3>
+                                <p>Estrategia y conexión con el cliente.</p>
+                            </div>
+                        </div>
+
+                        <!-- Design Card -->
+                        <div class="skill-card design">
+                            <div class="skill-icon">
+                                <i class="ph-bold ph-bezier-curve"></i>
+                            </div>
+                            <div class="skill-text">
+                                <h3>Diseño Editorial y Multimedia</h3>
+                                <p>Estética y comunicación visual.</p>
+                            </div>
+                        </div>
+
+                        <!-- Dev Card -->
+                        <div class="skill-card dev">
+                            <div class="skill-icon">
+                                <i class="ph-bold ph-code-block"></i>
+                            </div>
+                            <div class="skill-text">
+                                <h3>Desarrollo de Aplicaciones Web</h3>
+                                <p>Soluciones técnicas y funcionales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="image-wrapper">
+                        <img src="IMG/fotoperfil.png" alt="Retrato de Sara Rodriguez" class="profile-img">
+
+                        <!-- Floating abstract UI elements -->
+                        <div class="floating-badge top-right">
+                            <span>🚀</span> Innovación Constante
+                        </div>
+                        <div class="floating-badge bottom-left">
+                            <span>💡</span> Soluciones Creativas
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- === PORTFOLIO EN INICIO === -->
+            <div class="home-portfolio-preview"
+                style="margin-top: 8rem; padding-top: 4rem; border-top: 1px solid rgba(255,255,255,0.05);">
+                <div class="section-header">
+                    <h2 class="hero-title">Mi <span class="highlight">Portfolio</span></h2>
+                    <p class="hero-subtitle">Muestras de mi labor creativa y soluciones estratégicas.</p>
+                </div>
+
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="ilustraciones">Ilustraciones</button>
+                    <button class="filter-btn" data-filter="maquetacion">Maquetación</button>
+                    <button class="filter-btn" data-filter="carteleria">Cartelería</button>
+                    <button class="filter-btn" data-filter="logotipos">Logotipos</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="redes">Redes Sociales</button>
+                    <button class="filter-btn" data-filter="bodas">Papelería Bodas</button>
+                </div>
+
+                <div class="gallery-container gallery-render-target">
+                    <!-- Javascript will populate gallery items here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- === SECCIÓN 2: PORTFOLIO === -->
+        <section id="portfolio" class="page-section">
+            <div class="section-header">
+                <h2 class="hero-title">Mi <span class="highlight">Portfolio</span></h2>
+                <p class="hero-subtitle">Muestras de mi labor creativa y soluciones estratégicas.</p>
+            </div>
+
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="ilustraciones">Ilustraciones</button>
+                <button class="filter-btn" data-filter="maquetacion">Maquetación</button>
+                <button class="filter-btn" data-filter="carteleria">Cartelería</button>
+                <button class="filter-btn" data-filter="logotipos">Logotipos</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="redes">Redes Sociales</button>
+                <button class="filter-btn" data-filter="bodas">Papelería Bodas</button>
+            </div>
+
+            <div class="gallery-container gallery-render-target">
+                <!-- Javascript will populate gallery items here -->
+            </div>
+        </section>
+
+        <!-- === SECCIÓN 3: SERVICIOS === -->
+        <section id="servicios" class="page-section">
+            <div class="section-header">
+                <h2 class="hero-title">Mis <span class="highlight">Servicios</span></h2>
+                <p class="hero-subtitle">Soluciones integrales de alto impacto para elevar tu marca y conectar con tu
+                    público.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Branding -->
+                <div class="service-box service-design">
+                    <div class="srv-icon"><i class="ph-bold ph-swatches"></i></div>
+                    <h3>Diseño & Identidad Visual <span class="accent-text">(Branding)</span></h3>
+                    <p class="srv-desc">Servicios enfocados en la estética y la coherencia de marca.</p>
+                    <ul class="srv-list">
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Identidad Corporativa (IVC):</strong> Logos,
+                            paletas y tipografías.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Manuales de Marca:</strong> Documentación
+                            estandarizada.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Diseño de Logotipos:</strong> Imagotipos,
+                            isotipos vectoriales.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Ilustración Digital:</strong> Personalizada
+                            a tus necesidades.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Iconografía:</strong> Sets de iconos para
+                            apps y webs.</li>
+                    </ul>
+                </div>
+
+                <!-- Editorial -->
+                <div class="service-box service-editorial">
+                    <div class="srv-icon"><i class="ph-bold ph-book-open-text"></i></div>
+                    <h3>Editorial & Multimedia</h3>
+                    <p class="srv-desc">Servicios enfocados en la maquetación y la comunicación visual.</p>
+                    <ul class="srv-list">
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Diseño de Dossieres:</strong> Informes
+                            corporativos y catálogos.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Publicaciones Impresas:</strong> Revistas,
+                            libros y trípticos.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Cartelería Publicitaria:</strong> Creación
+                            de pósters y flyers.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Redes Sociales:</strong> Diseño de feed,
+                            banners e historias.</li>
+                    </ul>
+                </div>
+
+                <!-- Web -->
+                <div class="service-box service-dev">
+                    <div class="srv-icon"><i class="ph-bold ph-code"></i></div>
+                    <h3>Desarrollo Web & Programación</h3>
+                    <p class="srv-desc">Soluciones técnicas robustas para proyectos digitales.</p>
+                    <ul class="srv-list">
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Desarrollo Custom:</strong> Código sólido
+                            (HTML, CSS, JS).</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Sistemas WordPress:</strong> Gestores de
+                            contenido rápidos.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Landing Pages:</strong> Optimización
+                            incondicional para ventas.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Mantenimiento Web:</strong> Actualización y
+                            soporte.</li>
+                    </ul>
+                </div>
+
+                <!-- Marketing -->
+                <div class="service-box service-marketing">
+                    <div class="srv-icon"><i class="ph-bold ph-rocket-launch"></i></div>
+                    <h3>Marketing & Estrategia</h3>
+                    <p class="srv-desc">Servicios para dar visibilidad y sentido comercial real.</p>
+                    <ul class="srv-list">
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Consultoría de Comunicación:</strong>
+                            Presencia corporativa.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Estrategia de Contenidos:</strong> Qué, cómo
+                            y cuándo publicar.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Creatividad Publicitaria:</strong> Campañas
+                            visuales con alma.</li>
+                        <li><i class="ph-bold ph-check-circle"></i> <strong>Gestión de Activos:</strong> Eficiencia
+                            máxima en marketing online.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SECCIÓN 4: CONTACTO === -->
+        <section id="contacto" class="page-section">
+            <div class="section-header">
+                <h2 class="hero-title">Sigamos en <span class="highlight">Contacto</span></h2>
+                <p class="hero-subtitle">Visita mis redes y plataformas de trabajo. Estoy disponible para crear.</p>
+            </div>
+
+            <div class="social-cards-grid">
+                <!-- Behance -->
+                <a href="#" class="social-profile-card profile-behance" target="_blank">
+                    <div class="spc-bg"></div>
+                    <div class="spc-content">
+                        <i class="ph-fill ph-behance-logo"></i>
+                        <h3>Behance</h3>
+                        <p class="username">/SaraRodriguez</p>
+                    </div>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="#" class="social-profile-card profile-linkedin" target="_blank">
+                    <div class="spc-bg"></div>
+                    <div class="spc-content">
+                        <i class="ph-fill ph-linkedin-logo"></i>
+                        <h3>LinkedIn</h3>
+                        <p class="username">/in/SaraRodriguez</p>
+                    </div>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" class="social-profile-card profile-instagram" target="_blank">
+                    <div class="spc-bg"></div>
+                    <div class="spc-content">
+                        <i class="ph-fill ph-instagram-logo"></i>
+                        <h3>Instagram</h3>
+                        <p class="username">@Sara__Design</p>
+                    </div>
+                </a>
+
+                <!-- Facebook -->
+                <a href="#" class="social-profile-card profile-facebook" target="_blank">
+                    <div class="spc-bg"></div>
+                    <div class="spc-content">
+                        <i class="ph-fill ph-facebook-logo"></i>
+                        <h3>Facebook</h3>
+                        <p class="username">/SaraRodriguezDesign</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
