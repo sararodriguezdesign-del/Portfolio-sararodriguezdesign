@@ -36,42 +36,55 @@ document.addEventListener("DOMContentLoaded", () => {
     // 2. PORTFOLIO DYNAMIC GALLERY & FILTERING
     // ==========================================
     const galleryData = [
-        // --- SECCIÓN ILUSTRACIONES ---
-        { id: 1, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustraciones/Ilustracion1.jpg' },
-        { id: 2, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion2.jpg' },
-        { id: 3, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion3.jpg' },
-        { id: 4, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion4.jpg' },
-        { id: 2, title: 'Ilustración amigas', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion5.jpg' },
-        { id: 3, title: 'Ilustración amigas', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion6.jpg' },
-        { id: 4, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion7.jpg' },
-        { id: 4, title: 'Ilustración viaje con amigos', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion8.jpg' },
-        { id: 4, title: 'Ilustración familia', category: 'ilustraciones', img: 'IMG/Ilustraciones/ilustracion9.jpg' },
+        // --- ILUSTRACIONES ---
+        { id: 1, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustracion/Ilustracion1.jpg' },
+        { id: 2, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustracion/ilustracion2.jpg' },
+        { id: 3, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustracion/ilustracion3.jpg' },
+        { id: 4, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustracion/ilustracion4.jpg' },
+        { id: 5, title: 'Ilustración amigas', category: 'ilustraciones', img: 'IMG/Ilustracion/Ilustracion5.jpg' },
+        { id: 6, title: 'Ilustración amigas', category: 'ilustraciones', img: 'IMG/Ilustracion/Ilustracion6.jpg' },
+        { id: 7, title: 'Ilustración pareja', category: 'ilustraciones', img: 'IMG/Ilustracion/Ilustracion7.jpg' },
+        { id: 8, title: 'Ilustración viaje', category: 'ilustraciones', img: 'IMG/Ilustracion/Ilustracion8.jpg' },
+        { id: 9, title: 'Ilustración familia', category: 'ilustraciones', img: 'IMG/Ilustracion/Ilustracion9.jpg' },
+        { id: 10, title: 'Infografía Mockup', category: 'ilustraciones', img: 'IMG/Ilustracion/Infograf_a/Mock_up_infografia.jpg' },
+        { id: 11, title: 'Mockup Ilustración', category: 'ilustraciones', img: 'IMG/Ilustracion/Mock_up.jpg' },
 
-        // --- SECCIÓN LOGOTIPOS  ---
-        { id: 7, title: 'Logotipo Corporativo', category: 'logotipos', img: 'IMG/Logotipos/Logotipo1.jpg' },
-        { id: 12, title: 'Logotipo Marca Personal', category: 'logotipos', img: 'IMG/Logotipos/Logotipo2.jpg' },
-        { id: 13, title: 'Identidad Visual', category: 'logotipos', img: 'IMG/Logotipos/Logotipo3.jpg' },
-        { id: 14, title: 'Isotipo Moderno', category: 'logotipos', img: 'IMG/Logotipos/Logotipo4.jpg' },
+        // --- MAQUETACIÓN ---
+        { id: 20, title: 'Revista Air Jordan 1', category: 'maquetacion', img: 'IMG/Editorial/Maquetacion/Revista_Air_Jordan/Revista_Air_Jordan__1_.jpg' },
+        { id: 21, title: 'Libro Piel y Mente', category: 'maquetacion', img: 'IMG/Editorial/Maquetacion/Piel_y_Mente/Libro_Piel_y_Mente.jpg' },
+        { id: 22, title: 'Calendario Diseño', category: 'maquetacion', img: 'IMG/Editorial/Maquetacion/Calendario/Calendario.jpg' },
+        { id: 23, title: 'Dossier Sual', category: 'maquetacion', img: 'IMG/Branding/Dossieres_empresas/Sual/sual.png' },
+        { id: 24, title: 'Dossier Corporativo', category: 'maquetacion', img: 'IMG/Branding/Dossieres_empresas/Sual/sual1.png' },
 
-        // --- CARTELERIA ---
-        { id: 5, title: 'Cartel festival rural', category: 'carteleria', img: 'IMG/Carteleria/Cartel1.jpg' },
-        { id: 6, title: 'Cartelería Festival', category: 'carteleria', img: 'IMG/Carteleria/Cartel2.jpg' },
-        { id: 8, title: 'E-commerce Web', category: 'carteleria', img: 'IMG/Carteleria/Cartel3.jpg' },
-        { id: 9, title: 'Feed Instagram', category: 'carteleria', img: 'IMG/Carteleria/Cartel4.jpg' },
-        { id: 10, title: 'Papelería Boda', category: 'carteleria', img: 'IMG/Carteleria/Cartel5.jpg' },
+        // --- CARTELERÍA ---
+        { id: 30, title: 'Cartel Festival 1', category: 'carteleria', img: 'IMG/Editorial/Carteleria/Cartel1.jpg' },
+        { id: 31, title: 'Cartel Publicitario', category: 'carteleria', img: 'IMG/Editorial/Carteleria/Cartel2.jpg' },
+        { id: 32, title: 'Cartel Evento', category: 'carteleria', img: 'IMG/Editorial/Carteleria/Cartel3.jpg' },
+        { id: 33, title: 'Cartelera Cine', category: 'carteleria', img: 'IMG/Editorial/Carteleria/Cartel4.jpg' },
+        { id: 34, title: 'Cartel Diseño', category: 'carteleria', img: 'IMG/Editorial/Carteleria/Cartel5.jpg' },
 
-        // --- MAQUETACIÓN
-        { id: 5, title: 'Revista Corporativa', category: 'maquetacion', img: '' },
-        { id: 6, title: 'Cartelería Festival', category: 'maquetacion', img: '' },
-        { id: 8, title: 'E-commerce Web', category: 'maquetacion', img: '' },
-        { id: 9, title: 'Feed Instagram', category: 'maquetacion', img: '' },
-        { id: 10, title: 'Papelería Boda', category: 'maquetacion', img: '' },
-        // --- CAMISETAS ---
-        { id: 15, title: 'Diseño Camiseta Urban', category: 'camisetas', img: 'IMG/Camisetas/Camiseta1.jpg' },
-        { id: 16, title: 'Camiseta Ilustrada 2', category: 'camisetas', img: 'IMG/Camisetas/Camiseta2.jpg' },
-        { id: 17, title: 'Diseño Minimalista 3', category: 'camisetas', img: 'IMG/Camisetas/Camiseta3.jpg' },
-        { id: 18, title: 'Camiseta Tipográfica 4', category: 'camisetas', img: 'IMG/Camisetas/Camiseta4.jpg' },
-        { id: 19, title: 'Edición Limitada 5', category: 'camisetas', img: 'IMG/Camisetas/Camiseta5.jpg' },
+        // --- LOGOTIPOS ---
+        { id: 40, title: 'Logotipo Corporativo 1', category: 'logotipos', img: 'IMG/Branding/Logotipos/Logotipo1.jpg' },
+        { id: 41, title: 'Logotipo Marca Personal', category: 'logotipos', img: 'IMG/Branding/Logotipos/Logotipo2.jpg' },
+        { id: 42, title: 'Identidad Visual', category: 'logotipos', img: 'IMG/Branding/Logotipos/Logotipo3.jpg' },
+        { id: 43, title: 'Isotipo Moderno', category: 'logotipos', img: 'IMG/Branding/Logotipos/Logotipo4.jpg' },
+
+        // --- WEB ---
+        { id: 50, title: 'Web Artegur', category: 'web', img: 'IMG/Digital/P_gina_Web_Artegur.jpeg' },
+
+        // --- REDES SOCIALES ---
+        { id: 60, title: 'Feed Instagram Artegur', category: 'redes', img: 'IMG/Digital/Redes_Sociales/Mock_up_instagram_Artegur.jpg' },
+        { id: 61, title: 'Mockup Instagram', category: 'redes', img: 'IMG/Digital/Redes_Sociales/mock_up_instagram.jpg' },
+
+        // --- BODAS ---
+        { id: 70, title: 'Menú Boda 1', category: 'bodas', img: 'IMG/Bodas/Papeleria/menu1.jpg' },
+        { id: 71, title: 'Menú Boda 2', category: 'bodas', img: 'IMG/Bodas/Papeleria/menu2.jpg' },
+        { id: 72, title: 'Ilustración Ermita', category: 'bodas', img: 'IMG/Bodas/ilustraci_n_ermita.png' },
+
+        // --- PRODUCTO (Camisetas) ---
+        { id: 80, title: 'Camiseta Urban', category: 'camisetas', img: 'IMG/Producto/Camisetas/Camiseta1.jpg' },
+        { id: 81, title: 'Camiseta Ilustrada', category: 'camisetas', img: 'IMG/Producto/Camisetas/Camiseta2.jpg' },
+        { id: 82, title: 'Diseño Camiseta 3', category: 'camisetas', img: 'IMG/Producto/Camisetas/Camiseta3.jpg' },
     ];
     const galleryContainers = document.querySelectorAll('.gallery-render-target');
     const filterBtns = document.querySelectorAll('.filter-btn');
